@@ -3,14 +3,14 @@ import os
 import sqlite3
 import asyncio
 from aiogram import Bot, Dispatcher, F
-from aiogram.filters import Command
+from aiogram.filters import Command, CommandStart
 from aiogram.types import (
     Message, CallbackQuery,
     InlineKeyboardMarkup, InlineKeyboardButton
 )
 
 TOKEN = os.getenv("9203948733:AAGP9PweysRSrC9mItY3RPMMuZrT7AUP0U0")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+ADMIN_ID = int(os.getenv("5593098659", "0"))
 
 if not TOKEN:
     raise RuntimeError("Не задан BOT_TOKEN")
