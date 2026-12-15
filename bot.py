@@ -9,7 +9,7 @@ from aiogram.types import (
     InlineKeyboardMarkup, InlineKeyboardButton
 )
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("9203948733:AAGP9PweysRSrC9mItY3RPMMuZrT7AUP0U0")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 
 if not TOKEN:
