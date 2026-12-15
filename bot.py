@@ -47,7 +47,7 @@ load_dotenv()
 
 BOT_TOKEN = os.getenv('9203948733:AAGP9PweysRSrC9mItY3RPMMuZrT7AUP0U0')
 
-TON_DEPOSIT_ADDRESS = os.getenv('TON_DEPOSIT_ADDRESS')  # Адрес кошелька для приема
+ TON_DEPOSIT_ADDRESS = os.getenv('TON_DEPOSIT_ADDRESS')  # Адрес кошелька для приема
 TON_API_KEY = os.getenv('TON_API_KEY')  # Ключ от toncenter.com
 TON_API_BASE_URL = 'https://toncenter.com'
 
